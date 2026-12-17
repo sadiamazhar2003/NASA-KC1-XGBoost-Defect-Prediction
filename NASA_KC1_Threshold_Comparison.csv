@@ -1,0 +1,8 @@
+Metric,Threshold_0.50,Threshold_0.60
+Accuracy,0.7348,0.7992
+Precision,0.2588,0.2931
+Recall,0.7586,0.5862
+F1-Score,0.386,0.3908
+ROC-AUC,0.8518,0.8518
+False Positives,63.0,41.0
+False Negatives,7.0,12.0
